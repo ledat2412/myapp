@@ -1,0 +1,10 @@
+<%# <% if notice || alert %> 
+<% if notice %>
+  <%# <div class="alert">
+<%#    <%= flash[:notice] %>
+<%#    <%= flash[:alert] %>
+  <%# </div> %>
+  <p class="notice"><%= notice %></p>
+<% elsif alert %>
+  <p class="alert"><%= alert %></p>
+<% end %> 

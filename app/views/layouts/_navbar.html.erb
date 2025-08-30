@@ -1,0 +1,35 @@
+<div>
+  <ul>
+    <li class="home">
+      <%=link_to "Home", root_path,class:'skibidi' %>
+    </li>
+    <li class="user">
+      <%=link_to "My account", root_path,class:'skibidi' %>
+      <%= render 'user/session_manager' %>
+    </li>
+    <li class="index">
+      <%=link_to "index", pages_index_path,class:'skibidi' %>
+    </li>
+    <li class="infor">
+      <%=link_to "infor", pages_infor_path,class:'skibidi' %>
+    </li>
+    <li class="about">
+      <%=link_to "about", pages_about_path,class:'skibidi' %>
+    </li>
+    <li class="posts">
+      <%=link_to "Posts", posts_path,class:'skibidi' %>
+    </li>
+    <li class="artists">
+      <%=link_to "Artists", root_path,class:'skibidi' %>
+    </li>
+    <li class="tags">
+      <%=link_to "Tags", root_path,class:'skibidi' %>
+    </li>
+    <li class="wiki">
+      <%=link_to "Wiki", root_path,class:'skibidi' %>
+    </li>
+    <li class="forum">
+      <%=link_to "Forum", root_path,class:'skibidi' %>
+    </li>
+  </ul>
+</div>

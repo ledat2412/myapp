@@ -1,0 +1,17 @@
+<div id="<%= dom_id post %>">
+  <p>
+    <strong>Title:</strong>
+    <%= post.title %>
+  </p>
+  <h4>posted by: <%= post.user.email %></h4>
+  <h4>posted by: <%= link_to post.user.name, user_path(post.user) %></h4>
+<h6><%= post.created_at.strftime("%B %d, %Y") %></h6>
+<h6><%= post.updated_at.strftime("%B %d, %Y") %></h6>
+<h6><%= pluralize(post.views, "view") %></h6>
+<%# <h6><%= pluralize(post.comments.count, "comment") %>
+  <p>
+    <strong>Body:</strong>
+    <%= post.body %>
+  </p>
+
+</div>

@@ -1,0 +1,10 @@
+<% if user_signed_in? %>
+  <p>Welcome back, <%= current_user.name %>!</p>
+  <p>your email is: <%= current_user.email %>!</p>
+  <li><%= button_to "Logout", destroy_user_session_path, method: :delete %></li>
+  <%# <li><%= link_to "My Posts", %></li>
+  <li><%= link_to "My Info", edit_user_registration_path %></li>
+<% else %>
+  <li><%= link_to "Login", new_user_session_path %></li>
+  <li><%= link_to "Sign up", new_user_registration_path %></li>
+<% end %>
